@@ -60,7 +60,7 @@
 
 ## Output:
 
-<img width="1917" height="911" alt="image" src="https://github.com/user-attachments/assets/cee5f661-25f4-46a5-95c4-10e93e753082" />
+<img width="1917" height="910" alt="image" src="https://github.com/user-attachments/assets/660da3df-4657-45c5-b60a-38e7494099a8" />
 
 
 ### Name: THAMARAISELVI V
